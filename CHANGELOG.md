@@ -2,9 +2,16 @@
 
 Updates to Easy Isometric for iPad and iPhone, plus changes to the website. App Store releases, internal previews, and work in development have separate availability labels.
 
+## 0.27.1 — TestFlight preview
+
+> **Available to invited TestFlight testers.** Build 174. December 8, 2026. Requires iOS or iPadOS 15 or later. An App Store release has not been confirmed.
+
+- Apple has confirmed that this build completed processing and is available for TestFlight testing. App Review and public distribution status remain unverified.
+- See the work under test below for recent tee-placement changes. The exact contents of build 174 have not been independently verified.
+
 ## 0.27
 
-> **Released on the App Store.** November 23, 2026. Requires iOS or iPadOS 15 or later.
+> **Released on the App Store.** November 24, 2026 (US listing). Requires iOS or iPadOS 15 or later.
 
 ### Improvements
 
@@ -25,7 +32,7 @@ Updates to Easy Isometric for iPad and iPhone, plus changes to the website. App 
 
 ## 0.26.1
 
-> **Released on the App Store.** November 18, 2026. Requires iOS 15 or later.
+> **Released on the App Store.** November 19, 2026 (US listing). Requires iOS 15 or later.
 
 ### Fixes
 
@@ -33,7 +40,7 @@ Updates to Easy Isometric for iPad and iPhone, plus changes to the website. App 
 
 ## 0.26
 
-> **Released on the App Store.** November 8, 2026. Requires iOS 15 or later.
+> **Released on the App Store.** November 9, 2026 (US listing). Requires iOS 15 or later.
 
 ### Improvements
 
@@ -73,6 +80,12 @@ Updates to Easy Isometric for iPad and iPhone, plus changes to the website. App 
 - Corrected nominal pipe size labels in the bill of materials and PDF output while preserving metric settings.
 
 ## In development
+
+> **Tee placement under test.** Implemented and tested in the iOS source. Availability in the App Store app has not been confirmed.
+
+- Connect a standard or reducing tee by its branch to a compatible pipe end or fitting. Keep the branch aligned while rotating the straight run.
+- Retain the branch connection and straight-run orientation after saving and reopening a drawing.
+- Dropping a tee just inside a pipe's open end now offers the end-connection preview when the drop is within snap range.
 
 > **Under test.** These sync changes are not enabled in the customer app. No public release date is set.
 
